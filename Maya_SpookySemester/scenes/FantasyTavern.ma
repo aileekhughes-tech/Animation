@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: FantasyTavern.ma
-//Last modified: Fri, Dec 04, 2026 10:52:19 PM
+//Last modified: Mon, Dec 14, 2026 05:05:26 PM
 //Codeset: UTF-8
 requires maya "2026";
 requires "mtoa" "5.6.4";
@@ -10,18 +10,18 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202507081222-4d6919b75c";
 fileInfo "osv" "Mac OS X 20.5.2";
-fileInfo "UUID" "87A4B881-8C41-F77C-5417-9AA55D5E9942";
+fileInfo "UUID" "34E9A64F-D24E-D430-8F8A-AA849B0E18E4";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "F169AAC7-4C66-B914-1F3B-4E8114FB4997";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -0.64105327729545358 196.64454689723453 249.39128246619438 ;
-	setAttr ".r" -type "double3" -19.538352730078909 346.59999999910463 4.0869571716378452e-16 ;
+	setAttr ".t" -type "double3" 275.47491604229526 302.73107719374639 824.25516974411653 ;
+	setAttr ".r" -type "double3" -373.5383527300761 732.99999999898614 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "A6F11828-4296-1A26-4616-9BACC383A77E";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 333.44197165549787;
+	setAttr ".coi" 929.54145379098486;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -261045,20 +261045,20 @@ createNode transform -n "Winebottle10" -p "Cubby26";
 createNode transform -n "Winebottle3" -p "Winebottle10";
 	rename -uid "FB067878-6B4A-9B47-C707-C8AF84045912";
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "69483CE4-0E49-3939-5968-C4A974E0565C";
+	rename -uid "DD437D8D-6745-CCD1-DEA4-CF85C3A782BE";
 	setAttr -s 2 ".lnk";
 	setAttr -s 2 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "06ACB910-5F48-ECA8-66DC-C586EFBF4935";
+	rename -uid "2696128D-B94C-CB89-4CA4-91B1D103FA09";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "1BE881A1-254B-B0BE-8B9E-42846299F3D1";
+	rename -uid "0A3BE427-A242-3501-31F8-F598A970A19A";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "6016D81F-8849-7BF1-8449-DA8CBA3C9DFB";
+	rename -uid "EDC43B2C-E64E-5801-812C-5D8129CC88DD";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "9A5CA620-43BB-4C51-E930-37A492F95DD7";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "FCC2473C-CD40-796D-8724-A8AEFD725627";
+	rename -uid "0137CF33-4548-923C-6DA5-8882586354FB";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "A24A391A-4358-BAA7-A5DF-1E9EB12518EB";
 	setAttr ".g" yes;
@@ -261167,8 +261167,6 @@ select -ne :defaultColorMgtGlobals;
 select -ne :hardwareRenderGlobals;
 	setAttr ".ctrs" 256;
 	setAttr ".btrs" 512;
-select -ne :ikSystem;
-	setAttr -s 4 ".sol";
 connectAttr "polyCube1.out" "FloorShape.i";
 connectAttr "polyCube2.out" "BeamShape1.i";
 relationship "link" ":lightLinker1" ":initialShadingGroup.message" ":defaultLightSet.message";
